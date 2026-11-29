@@ -1,0 +1,4 @@
+node_modules/
+build/
+*.f32
+audio/soundtrack.wav
